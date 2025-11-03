@@ -1,0 +1,1 @@
+import{Q as a,a as r}from"./QLayout-BbxIDbJx.js";import{c as n,w as e,r as s,o as _,a as t}from"./index-BaYQuoue.js";const m={__name:"AuthLayout",setup(c){return(u,l)=>{const o=s("router-view");return _(),n(a,{view:"lHh Lpr lFf"},{default:e(()=>[t(r,null,{default:e(()=>[t(o)]),_:1})]),_:1})}}};export{m as default};
