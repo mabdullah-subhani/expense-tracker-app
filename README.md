@@ -73,7 +73,7 @@ Displays two interactive charts:
 * **Bar Chart** → Shows *Monthly Expenses* (last six months trend)  
 * **Donut Chart** → Shows *Top Expense Categories* (top 5 categories overall)  
 
-Below charts:
+Below stats:
 * **Quick Stats** → Total Expenses, Total Categories (digital stats)  
 * **Filters** → Select time ranges (Last Day, Week, Month, 3 Months, Year)  
 * Shows total amount & highest expense category summary  
